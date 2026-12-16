@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201712">
+  <meta name="description" content="Coffee House — thoughtfully sourced coffee, crafted slowly and served with a little sunshine. Explore the menu and order for pickup.">
+  <title>Coffee House — A little more slow, a little more soul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Coffee House home">
+        <span class="brand-mark" aria-hidden="true">C<span>H</span></span>
+        <span class="brand-name">coffee<span>house</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">Our story</a>
+        <a href="#menu">The menu</a>
+        <a href="#experience">The experience</a>
+        <a href="#contact">Find us</a>
+        <button class="nav-order" type="button" data-open-cart>Order now <span aria-hidden="true">↗</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="A freshly poured cup of coffee on a cafe table"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> GOOD DAYS START HERE</p>
+        <h1 id="hero-title">Fresh Coffee,<br>Happy <em>Moments.</em></h1>
+        <p class="hero-copy">Thoughtfully sourced beans, a familiar favourite, and a moment that’s all yours. Pull up a chair.</p>
+        <div class="hero-actions">
+          <a class="button button-cream" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+          <button class="text-link hero-link" type="button" data-open-cart><span class="play-icon" aria-hidden="true">↗</span> Order now</button>
+        </div>
+      </div>
+      <div class="hero-note"><span>EST. WITH LOVE</span><span>INDIA · 2024</span></div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO SLOW DOWN</a>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="intro-photo photo-frame">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Warm light falling across a quiet coffee shop" loading="lazy">
+        <div class="photo-stamp"><span>MADE WITH</span><strong>♡</strong><span>IN EVERY CUP</span></div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span> A PLACE TO PAUSE</p>
+        <h2>More than coffee.<br><em>A feeling.</em></h2>
+        <p class="body-copy">Coffee House began with a simple thought: the everyday deserves a little ceremony. We work with growers who care as much as we do, then roast in small batches to bring every bean’s best to your cup.</p>
+        <p class="body-copy">No rush, no fuss. Just good coffee, good people, and a seat waiting for you.</p>
+        <a class="button button-dark" href="#experience">Discover More <span aria-hidden="true">↗</span></a>
+        <div class="signature"><span>Always brewing,</span><strong>The Coffee House team</strong></div>
+      </div>
+      <span class="section-number">01 / THE STORY</span>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> YOUR USUAL, OR SOMETHING NEW?</p>
+          <h2>Good things,<br><em>brewed daily.</em></h2>
+        </div>
+        <p class="section-aside">Good beans. No shortcuts.<br>Find your new favourite.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter coffee menu">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>08</span></button>
+          <button class="filter-button" type="button" data-filter="hot" aria-pressed="false">Hot coffee</button>
+          <button class="filter-button" type="button" data-filter="cold" aria-pressed="false">Cold coffee</button>
+          <button class="filter-button" type="button" data-filter="special" aria-pressed="false">Special coffee</button>
+        </div>
+        <span class="menu-note">MADE FRESH WHEN YOU ORDER</span>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="menu-footnote">All prices in INR. Plant-based milk available on request. <span>Good coffee takes a moment — we promise it’s worth it.</span></p>
+    </section>
+
+    <section class="offer-section" aria-labelledby="offer-title">
+      <div class="offer-image" role="img" aria-label="Coffee and pastry served at the cafe"></div>
+      <div class="offer-content">
+        <p class="eyebrow light-eyebrow"><span></span> A LITTLE SOMETHING EXTRA</p>
+        <p class="offer-tag">THE SLOW MORNING</p>
+        <h2 id="offer-title">Your coffee.<br>Your pastry.<br><em>A better morning.</em></h2>
+        <p>Pair any cappuccino with our buttery house croissant. The kind of breakfast that makes getting up feel like a good idea.</p>
+        <div class="offer-bottom">
+          <span class="offer-price"><strong>₹249</strong><s>₹320</s><small>COFFEE + CROISSANT</small></span>
+          <button class="button button-cream" type="button" data-add-offer>Make it a morning <span aria-hidden="true">↗</span></button>
+        </div>
+        <span class="offer-discount">A LITTLE<br><strong>22%</strong><br>OFF</span>
+        <small class="offer-disclaimer">Demo offer · sample pricing · availability may vary</small>
+      </div>
+    </section>
+
+    <section class="values-section section-pad" id="experience">
+      <div class="values-intro">
+        <p class="eyebrow"><span></span> THE GOOD STUFF</p>
+        <h2>Small details.<br><em>Big difference.</em></h2>
+        <p>It’s not one big thing. It’s all the little things, done with care.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card"><span class="value-icon" aria-hidden="true">✳</span><h3>Fresh Coffee Beans</h3><p>Responsibly sourced, carefully roasted, and brewed fresh for every cup.</p></article>
+        <article class="value-card"><span class="value-icon" aria-hidden="true">◒</span><h3>Premium Quality</h3><p>Thoughtful ingredients and careful preparation make every sip count.</p></article>
+        <article class="value-card"><span class="value-icon" aria-hidden="true">⌂</span><h3>Experienced Baristas</h3><p>Our baristas bring patience and practice to every pour, shot, and silky swirl.</p></article>
+        <article class="value-card"><span class="value-icon" aria-hidden="true">☼</span><h3>Comfortable Environment</h3><p>A soft corner, a sunny table, and a welcoming space to stay awhile.</p></article>
+        <article class="value-card"><span class="value-icon" aria-hidden="true">₹</span><h3>Affordable Prices</h3><p>Everyday favourites at thoughtful prices, with no compromise on quality.</p></article>
+        <article class="value-card"><span class="value-icon" aria-hidden="true">♡</span><h3>Friendly Service</h3><p>Come as you are. There’s always a smile, a warm hello, and a cup for you.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <div><p class="eyebrow light-eyebrow"><span></span> OUR LITTLE CORNER OF THE WORLD</p><h2 id="gallery-title">Come on <em>in.</em></h2></div>
+        <p>Take a peek around.<br>We saved you the good seat.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-tall"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Cosy cafe interior with warm wooden details" loading="lazy"><figcaption>YOUR CORNER TABLE</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Barista preparing fresh coffee" loading="lazy"><figcaption>MADE SLOWLY</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Relaxed cafe atmosphere and seating" loading="lazy"><figcaption>STAY A LITTLE</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Freshly brewed coffee ready to enjoy" loading="lazy"><figcaption>THE DAILY POUR</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Coffee and a sweet treat on a cafe table" loading="lazy"><figcaption>A LITTLE TREAT</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="review-heading">
+        <p class="eyebrow"><span></span> KIND WORDS, WARM HEARTS</p>
+        <h2>It’s the little things<br>you <em>remember.</em></h2>
+      </div>
+      <div class="review-card" aria-live="polite">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p class="review-text" id="review-text"></p>
+        <div class="review-person"><div class="review-avatar" id="review-avatar"></div><div><strong id="review-name"></strong><span id="review-detail"></span></div><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div></div>
+      </div>
+      <div class="review-controls">
+        <span id="review-count">01 <i>/ 03</i></span>
+        <div><button type="button" class="review-arrow" data-review="previous" aria-label="Previous review">←</button><button type="button" class="review-arrow" data-review="next" aria-label="Next review">→</button></div>
+      </div>
+      <p class="demo-note">Sample testimonials for demonstration — replace with real customer reviews before publishing.</p>
+    </section>
+
+    <section class="visit-section" id="contact">
+      <div class="visit-photo" role="img" aria-label="Cafe table by a sunlit window"></div>
+      <div class="visit-content">
+        <p class="eyebrow light-eyebrow"><span></span> YOUR TABLE IS WAITING</p>
+        <h2>Make room<br>for a <em>good day.</em></h2>
+        <p>Drop in for your usual, stay for the unexpected. We’ll put the kettle on.</p>
+        <div class="visit-details">
+          <div><span>FIND OUR LITTLE CORNER</span><p>12, Sample Lane, Indiranagar<br>Bengaluru, Karnataka 560038</p></div>
+          <div><span>WHEN THE DOOR’S OPEN</span><p>Every day, 8:00 AM – 9:00 PM<br>Come by whenever.</p></div>
+          <div><span>SAY HELLO</span><p><a href="tel:+910000000000">+91 00000 00000</a><br><a href="mailto:hello@coffeehouse.example">hello@coffeehouse.example</a></p></div>
+        </div>
+        <a class="button button-cream" href="https://maps.google.com/?q=Indiranagar+Bengaluru" target="_blank" rel="noopener noreferrer">Find us on the map <span aria-hidden="true">↗</span></a>
+        <small class="details-note">Sample cafe details — update address, hours, and contact information before launch.</small>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow"><span></span> A NOTE FROM YOU</p>
+        <h2 id="contact-title">We’re all <em>ears.</em></h2>
+        <p class="contact-copy">A question, a kind word, a very specific milk request? Write to us. This demo form won’t send or store messages.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row"><label>Your name<input name="name" type="text" autocomplete="name" placeholder="How should we call you?" required minlength="2"></label><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label></div>
+        <label>Phone number <span class="optional">(optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" pattern="[0-9+() .-]{7,20}"></label>
+        <label>Your message<textarea name="message" rows="3" placeholder="Tell us what’s on your mind..." required minlength="10"></textarea></label>
+        <div class="form-submit"><button class="button button-dark" type="submit">Send a little note <span aria-hidden="true">↗</span></button><span class="form-status" id="form-status" role="status"></span></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#top"><span class="brand-mark" aria-hidden="true">C<span>H</span></span><span class="brand-name">coffee<span>house</span></span></a>
+        <p>A little more slow.<br>A little more soul.<br>Always a good cup.</p>
+      </div>
+      <div class="footer-links"><span>WANDER AROUND</span><a href="#about">Our story</a><a href="#menu">The menu</a><a href="#experience">The experience</a><a href="#contact">Come say hello</a></div>
+      <div class="footer-connect"><span>LET’S KEEP IN TOUCH</span><a href="mailto:hello@coffeehouse.example">hello@coffeehouse.example</a><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">ig</a><a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">fb</a><a href="https://www.pinterest.com/" aria-label="Pinterest" target="_blank" rel="noopener noreferrer">p</a></div></div>
+      <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> COFFEE HOUSE. MADE WITH A LITTLE EXTRA CARE.</span><span>DEMO WEBSITE · NO REAL ORDERS OR MESSAGES ARE SUBMITTED</span></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow"><span></span> YOUR LITTLE PICK-ME-UP</p><h2 id="cart-title">Your bag <span id="cart-count" class="cart-count">0</span></h2></div><button class="icon-button" type="button" data-close-cart aria-label="Close shopping cart">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span aria-hidden="true">☕</span><h3>A good cup is calling.</h3><p>Your bag’s taking a little breather. Add a favourite from the menu.</p><button class="text-link dark-link" type="button" data-close-cart>Back to the menu <span aria-hidden="true">↗</span></button></div>
+    <div class="cart-summary" id="cart-summary"><div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p>Taxes and pickup details are handled at the counter.</p><button class="button button-dark checkout-button" type="button" id="checkout-button">Continue to checkout <span aria-hidden="true">↗</span></button><small>Demo only — no payment or real order is processed.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="confirmation-dialog" id="confirmation-dialog" aria-labelledby="confirmation-title">
+    <button class="icon-button dialog-close" type="button" data-close-dialog aria-label="Close order confirmation">×</button>
+    <span class="confirmation-icon" aria-hidden="true">✓</span>
+    <p class="eyebrow"><span></span> A PRETEND PICK-ME-UP</p>
+    <h2 id="confirmation-title">Looking good,<br><em>coffee lover.</em></h2>
+    <p id="confirmation-copy">Your demo order is ready to imagine. No real order or payment has been submitted.</p>
+    <button class="button button-dark" type="button" data-close-dialog>Lovely, thank you <span aria-hidden="true">↗</span></button>
+    <small>Demo interface · nothing has been sent to the cafe.</small>
+  </dialog>
+</body>
+</html>
